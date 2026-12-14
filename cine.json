@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.10",
-  "apk": "https://github.com/Maxlatino2026/maxlatino-updates/releases/download/cine-v1.0.10/maxcine.apk",
+  "versionCode": 12,
+  "versionName": "1.0.11",
+  "apk": "https://github.com/Maxlatino2026/maxlatino-updates/releases/download/cine-v1.0.11/maxcine.apk",
   "mandatory": false,
-  "notes": "Tablets en vertical y botones táctiles para cambiar de canal y salir."
+  "notes": "Inicio de sesión compatible con Chromecast y otros Google TV."
 }
